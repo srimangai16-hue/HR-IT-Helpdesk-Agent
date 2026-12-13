@@ -1,0 +1,12 @@
+{
+  "hr": {
+    "leave_policy": "Employees can request leave through the HR portal. Leave approval depends on manager approval.",
+    "payroll": "For salary and payslip queries, contact the HR payroll team.",
+    "onboarding": "New employees must complete onboarding documents and identity verification."
+  },
+  "it": {
+    "password_reset": "Use the company password reset portal to reset your password.",
+    "wifi": "Check your Wi-Fi connection and restart your device. Contact IT support if the issue continues.",
+    "software": "Raise an IT support ticket for software installation or access requests."
+  }
+}
